@@ -1,0 +1,9 @@
+.git
+.gitignore
+.idea
+*.md
+LICENSE
+.env
+docker-compose.yml
+Dockerfile
+.dockerignore
